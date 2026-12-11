@@ -1,0 +1,63 @@
+---
+---
+
+<nav class="fixed top-0 w-full z-50 backdrop-blur-md bg-spidey-darker/80 border-b border-spidey-web">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+    <!-- Logo -->
+    <a href="#hero" class="flex items-center gap-3 group">
+      <!-- Spider icon -->
+      <svg class="w-5 h-5 text-spidey-red animate-web-swing" viewBox="0 0 24 24" fill="currentColor">
+        <path d="M12 2C12 2 10 6 10 8C10 8 8 7 6 6L8 10C8 10 5 9 3 9L7 12C7 12 4 13 3 15L8 13C8 13 7 16 7 18L10 14C10 14 10 17 10 20L12 16L14 20C14 20 14 17 14 14L17 18C17 18 16 16 16 13L21 15C20 13 17 12 17 12L21 9C19 9 16 10 16 10L18 6C16 7 14 8 14 8C14 6 12 2 12 2Z"/>
+      </svg>
+      <span class="font-heading text-2xl tracking-wider">
+        <span class="text-spidey-red">R</span><span class="text-spidey-light">R</span>
+      </span>
+      <span class="text-gray-400 text-sm hidden sm:inline">Portfolio</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <div class="hidden md:flex items-center gap-8">
+      <a href="#hero" class="text-gray-400 hover:text-spidey-red transition-colors duration-300 text-sm uppercase tracking-wider">Inicio</a>
+      <a href="#about" class="text-gray-400 hover:text-spidey-red transition-colors duration-300 text-sm uppercase tracking-wider">Sobre Mí</a>
+      <a href="#skills" class="text-gray-400 hover:text-spidey-red transition-colors duration-300 text-sm uppercase tracking-wider">Habilidades</a>
+      <a href="#projects" class="text-gray-400 hover:text-spidey-red transition-colors duration-300 text-sm uppercase tracking-wider">Proyectos</a>
+      <a href="#blog" class="text-gray-400 hover:text-spidey-red transition-colors duration-300 text-sm uppercase tracking-wider">Blog</a>
+      <a href="#contact" class="text-gray-400 hover:text-spidey-red transition-colors duration-300 text-sm uppercase tracking-wider">Contacto</a>
+    </div>
+
+    <!-- Mobile hamburger -->
+    <button id="menu-toggle" class="md:hidden text-gray-400 hover:text-spidey-red transition" aria-label="Menú">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden fixed inset-0 top-16 bg-spidey-darker/95 backdrop-blur-lg z-40">
+    <div class="flex flex-col items-center justify-center h-full gap-8">
+      <a href="#hero" class="text-2xl font-heading text-gray-300 hover:text-spidey-red transition" data-mobile-link>INICIO</a>
+      <a href="#about" class="text-2xl font-heading text-gray-300 hover:text-spidey-red transition" data-mobile-link>SOBRE MÍ</a>
+      <a href="#skills" class="text-2xl font-heading text-gray-300 hover:text-spidey-red transition" data-mobile-link>HABILIDADES</a>
+      <a href="#projects" class="text-2xl font-heading text-gray-300 hover:text-spidey-red transition" data-mobile-link>PROYECTOS</a>
+      <a href="#blog" class="text-2xl font-heading text-gray-300 hover:text-spidey-red transition" data-mobile-link>BLOG</a>
+      <a href="#contact" class="text-2xl font-heading text-gray-300 hover:text-spidey-red transition" data-mobile-link>CONTACTO</a>
+    </div>
+  </div>
+</nav>
+
+<script>
+  const toggle = document.getElementById('menu-toggle');
+  const menu = document.getElementById('mobile-menu');
+  const links = document.querySelectorAll('[data-mobile-link]');
+
+  toggle?.addEventListener('click', () => {
+    menu?.classList.toggle('hidden');
+  });
+
+  links.forEach(link => {
+    link.addEventListener('click', () => {
+      menu?.classList.add('hidden');
+    });
+  });
+</script>

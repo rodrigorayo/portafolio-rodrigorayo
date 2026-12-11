@@ -1,0 +1,80 @@
+---
+---
+
+<section id="hero" class="relative min-h-screen flex items-center justify-center overflow-hidden web-pattern">
+  <!-- Spider web decoration top-right -->
+  <svg class="absolute top-0 right-0 w-80 h-80 opacity-[0.07]" viewBox="0 0 300 300" stroke="white" fill="none" stroke-width="0.5">
+    <line x1="300" y1="0" x2="0" y2="300"/>
+    <line x1="300" y1="0" x2="0" y2="200"/>
+    <line x1="300" y1="0" x2="0" y2="100"/>
+    <line x1="300" y1="0" x2="100" y2="300"/>
+    <line x1="300" y1="0" x2="200" y2="300"/>
+    <line x1="300" y1="0" x2="0" y2="0"/>
+    <line x1="300" y1="0" x2="300" y2="300"/>
+    <path d="M 300 0 Q 250 50 200 50" />
+    <path d="M 300 0 Q 200 100 150 100" />
+    <path d="M 300 0 Q 150 150 100 150" />
+    <path d="M 300 0 Q 100 200 50 200" />
+  </svg>
+
+  <!-- Spider web decoration bottom-left -->
+  <svg class="absolute bottom-0 left-0 w-60 h-60 opacity-[0.05] rotate-180" viewBox="0 0 300 300" stroke="white" fill="none" stroke-width="0.5">
+    <line x1="300" y1="0" x2="0" y2="300"/>
+    <line x1="300" y1="0" x2="0" y2="200"/>
+    <line x1="300" y1="0" x2="0" y2="100"/>
+    <line x1="300" y1="0" x2="100" y2="300"/>
+    <line x1="300" y1="0" x2="200" y2="300"/>
+    <path d="M 300 0 Q 250 50 200 50" />
+    <path d="M 300 0 Q 200 100 150 100" />
+    <path d="M 300 0 Q 150 150 100 150" />
+  </svg>
+
+  <!-- Floating particles -->
+  <div class="absolute top-20 left-20 w-2 h-2 rounded-full bg-spidey-red animate-float opacity-60" style="animation-delay: 0s;"></div>
+  <div class="absolute top-40 right-32 w-1 h-1 rounded-full bg-spidey-light animate-float opacity-40" style="animation-delay: 1s;"></div>
+  <div class="absolute bottom-32 left-40 w-1.5 h-1.5 rounded-full bg-spidey-accent animate-float opacity-50" style="animation-delay: 2s;"></div>
+  <div class="absolute top-60 right-20 w-1 h-1 rounded-full bg-spidey-red animate-float opacity-30" style="animation-delay: 3s;"></div>
+  <div class="absolute bottom-40 right-60 w-2 h-2 rounded-full bg-spidey-light animate-float opacity-40" style="animation-delay: 1.5s;"></div>
+  <div class="absolute bottom-60 left-60 w-1 h-1 rounded-full bg-spidey-accent animate-float opacity-60" style="animation-delay: 0.5s;"></div>
+
+  <!-- Red/blue gradient ambient glow -->
+  <div class="absolute top-1/4 -left-32 w-96 h-96 bg-spidey-red/5 rounded-full blur-3xl"></div>
+  <div class="absolute bottom-1/4 -right-32 w-96 h-96 bg-spidey-blue/5 rounded-full blur-3xl"></div>
+
+  <!-- Main Content -->
+  <div class="text-center px-6 z-10">
+    <p class="text-spidey-light uppercase tracking-[0.3em] text-sm mb-6 animate-slide-up opacity-0" style="animation-delay: 0.2s;">
+      // Bienvenido a mi universo
+    </p>
+
+    <h1 class="font-heading text-6xl md:text-8xl lg:text-9xl text-gradient animate-glow-pulse animate-slide-up opacity-0" style="animation-delay: 0.4s;">
+      RODRIGO RAYO
+    </h1>
+
+    <h2 class="font-heading text-2xl md:text-4xl text-white/90 mt-2 animate-slide-up opacity-0" style="animation-delay: 0.6s;">
+      Ingeniero de Sistemas
+    </h2>
+
+    <div class="w-32 h-0.5 bg-gradient-to-r from-spidey-red to-spidey-blue mx-auto my-6 animate-slide-up opacity-0" style="animation-delay: 0.7s;"></div>
+
+    <p class="text-gray-400 text-lg max-w-xl mx-auto animate-slide-up opacity-0" style="animation-delay: 0.8s;">
+      Desarrollo de Software · Soluciones Creativas · Innovación Tecnológica
+    </p>
+
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mt-10 animate-slide-up opacity-0" style="animation-delay: 1s;">
+      <a href="#projects" class="border-2 border-spidey-light text-spidey-light hover:bg-spidey-light hover:text-white px-8 py-3 rounded-lg transition-all duration-300 font-medium tracking-wider text-sm uppercase">
+        Ver Proyectos
+      </a>
+      <a href="#contact" class="border-2 border-spidey-red text-spidey-red hover:bg-spidey-red hover:text-white px-8 py-3 rounded-lg transition-all duration-300 font-medium tracking-wider text-sm uppercase">
+        Contáctame
+      </a>
+    </div>
+  </div>
+
+  <!-- Scroll indicator -->
+  <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-bounce">
+    <svg class="w-6 h-6 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+    </svg>
+  </div>
+</section>

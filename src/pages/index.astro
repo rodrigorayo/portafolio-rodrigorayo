@@ -1,0 +1,42 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Navbar from '../components/Navbar.astro';
+import Hero from '../components/Hero.astro';
+import About from '../components/About.astro';
+import Skills from '../components/Skills.astro';
+import Projects from '../components/Projects.astro';
+import Blog from '../components/Blog.astro';
+import Contact from '../components/Contact.astro';
+---
+
+<BaseLayout title="Rodrigo Rayo | Ingeniero de Sistemas">
+  <Navbar />
+  <main>
+    <Hero />
+    <About />
+    <Skills />
+    <Projects />
+    <Blog />
+    <Contact />
+  </main>
+  
+  <!-- Footer -->
+  <footer class="bg-spidey-darker border-t border-spidey-web py-8 px-6">
+    <div class="max-w-6xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+      <div class="flex items-center gap-2">
+        <span class="font-heading text-2xl">
+          <span class="text-spidey-red">R</span><span class="text-spidey-light">R</span>
+        </span>
+        <span class="text-gray-500 text-sm">© 2026 Rodrigo Rayo. Todos los derechos reservados.</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="#hero" class="text-gray-500 hover:text-spidey-red transition text-sm">Volver arriba ↑</a>
+      </div>
+    </div>
+    <div class="max-w-6xl mx-auto mt-4 pt-4 border-t border-spidey-web/50 text-center">
+      <p class="text-gray-600 text-xs">
+        Diseñado y desarrollado con 🕷️ por Rodrigo Rayo — Tema: Spider-Verse 2026
+      </p>
+    </div>
+  </footer>
+</BaseLayout>

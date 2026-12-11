@@ -1,0 +1,104 @@
+---
+const projects = [
+  {
+    title: 'E-Commerce App',
+    description: 'Plataforma de comercio electrónico completa con carrito de compras, pasarela de pagos y panel de administración.',
+    tags: ['React', 'Node.js', 'MongoDB'],
+    category: 'web'
+  },
+  {
+    title: 'Dashboard Analytics',
+    description: 'Panel de control interactivo con gráficos en tiempo real, reportes y exportación de datos.',
+    tags: ['Next.js', 'TypeScript', 'PostgreSQL'],
+    category: 'web'
+  },
+  {
+    title: 'App Mobile Fitness',
+    description: 'Aplicación móvil para seguimiento de rutinas de ejercicio con planes personalizados.',
+    tags: ['React Native', 'Firebase', 'Expo'],
+    category: 'mobile'
+  },
+  {
+    title: 'Landing Page Creativa',
+    description: 'Página de aterrizaje con animaciones avanzadas y diseño responsive para una startup.',
+    tags: ['Astro', 'Tailwind', 'GSAP'],
+    category: 'design'
+  },
+  {
+    title: 'API REST Microservicios',
+    description: 'Arquitectura de microservicios con autenticación JWT, documentación Swagger y tests automatizados.',
+    tags: ['Node.js', 'Express', 'Docker'],
+    category: 'web'
+  },
+  {
+    title: 'Portfolio v1',
+    description: 'Primera versión de mi portafolio personal con diseño minimalista y modo oscuro.',
+    tags: ['HTML', 'CSS', 'JavaScript'],
+    category: 'design'
+  }
+];
+
+const filters = ['Todos', 'Web', 'Mobile', 'Diseño'];
+---
+
+<section id="projects" class="py-24 px-6 bg-spidey-dark">
+  <!-- Title -->
+  <div class="text-center mb-12">
+    <p class="text-spidey-light uppercase tracking-[0.3em] text-sm mb-4">// Mi trabajo</p>
+    <h2 class="font-heading text-5xl md:text-6xl text-white">PROYECTOS</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <!-- Filters -->
+  <div class="flex flex-wrap justify-center gap-4 mb-12">
+    {filters.map((filter, i) => (
+      <button class={`px-6 py-2 rounded-full border text-sm uppercase tracking-wider transition-all duration-300 ${i === 0 ? 'bg-spidey-red text-white border-spidey-red' : 'border-spidey-web text-gray-400 hover:border-spidey-red hover:text-spidey-red'}`}>
+        {filter}
+      </button>
+    ))}
+  </div>
+
+  <!-- Projects Grid -->
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    {projects.map((project) => (
+      <div class="bg-spidey-darker rounded-xl overflow-hidden border border-spidey-web group hover:border-spidey-red/50 transition-all duration-300 hover:shadow-lg hover:shadow-spidey-red/10 hover:-translate-y-1">
+        <!-- Image placeholder -->
+        <div class="h-48 bg-gradient-to-br from-spidey-web to-spidey-dark flex items-center justify-center relative overflow-hidden">
+          <div class="text-center">
+            <svg class="w-12 h-12 text-gray-600 mx-auto mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 15.75l5.159-5.159a2.25 2.25 0 013.182 0l5.159 5.159m-1.5-1.5l1.409-1.409a2.25 2.25 0 013.182 0l2.909 2.909M3.75 21h16.5a2.25 2.25 0 002.25-2.25V5.25a2.25 2.25 0 00-2.25-2.25H3.75a2.25 2.25 0 00-2.25 2.25v13.5a2.25 2.25 0 002.25 2.25z"/>
+            </svg>
+            <span class="text-gray-600 text-sm">Imagen del Proyecto</span>
+          </div>
+          <!-- Hover overlay -->
+          <div class="absolute inset-0 bg-spidey-red/0 group-hover:bg-spidey-red/10 transition-all duration-300"></div>
+        </div>
+
+        <!-- Content -->
+        <div class="p-6">
+          <h3 class="font-heading text-xl text-white group-hover:text-spidey-accent transition-colors">{project.title}</h3>
+          <p class="text-gray-400 text-sm mt-2 line-clamp-2">{project.description}</p>
+
+          <!-- Tags -->
+          <div class="flex flex-wrap gap-2 mt-4">
+            {project.tags.map((tag) => (
+              <span class="bg-spidey-red/10 text-spidey-accent text-xs px-2 py-1 rounded">{tag}</span>
+            ))}
+          </div>
+
+          <!-- Links -->
+          <div class="flex justify-between items-center mt-4 pt-4 border-t border-spidey-web">
+            <a href="#" class="text-spidey-light text-sm hover:text-spidey-red transition-colors inline-flex items-center gap-1">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              Ver Demo
+            </a>
+            <a href="#" class="text-spidey-light text-sm hover:text-spidey-red transition-colors inline-flex items-center gap-1">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              Código
+            </a>
+          </div>
+        </div>
+      </div>
+    ))}
+  </div>
+</section>

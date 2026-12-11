@@ -1,0 +1,62 @@
+---
+const categories = [
+  {
+    name: 'Frontend',
+    icon: `<svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5"/></svg>`,
+    skills: ['HTML', 'CSS', 'JavaScript', 'React', 'Astro', 'Tailwind CSS']
+  },
+  {
+    name: 'Backend',
+    icon: `<svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5.25 14.25h13.5m-13.5 0a3 3 0 01-3-3m3 3a3 3 0 100 6h13.5a3 3 0 100-6m-16.5-3a3 3 0 013-3h13.5a3 3 0 013 3m-19.5 0a4.5 4.5 0 01.9-2.7L5.737 5.1a3.375 3.375 0 012.7-1.35h7.126c1.062 0 2.062.5 2.7 1.35l2.587 3.45a4.5 4.5 0 01.9 2.7m0 0a3 3 0 01-3 3m0 3h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008zm-3 6h.008v.008h-.008v-.008zm0-6h.008v.008h-.008v-.008z"/></svg>`,
+    skills: ['Node.js', 'Python', 'Java', 'SQL', 'Express']
+  },
+  {
+    name: 'Herramientas',
+    icon: `<svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11.42 15.17l-5.65 5.65a2.1 2.1 0 01-2.97-2.97l5.65-5.65m2.97 2.97l5.657-5.657a2.1 2.1 0 000-2.97 2.1 2.1 0 00-2.97 0L8.464 12.12m2.97 2.97L8.46 12.12"/></svg>`,
+    skills: ['Git', 'Docker', 'VS Code', 'Figma', 'Postman']
+  },
+  {
+    name: 'Bases de Datos',
+    icon: `<svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M20.25 6.375c0 2.278-3.694 4.125-8.25 4.125S3.75 8.653 3.75 6.375m16.5 0c0-2.278-3.694-4.125-8.25-4.125S3.75 4.097 3.75 6.375m16.5 0v11.25c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125V6.375m16.5 0v3.75m-16.5-3.75v3.75m16.5 0v3.75C20.25 16.153 16.556 18 12 18s-8.25-1.847-8.25-4.125v-3.75m16.5 0c0 2.278-3.694 4.125-8.25 4.125s-8.25-1.847-8.25-4.125"/></svg>`,
+    skills: ['PostgreSQL', 'MongoDB', 'MySQL', 'Firebase']
+  },
+  {
+    name: 'Cloud & DevOps',
+    icon: `<svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 00-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z"/></svg>`,
+    skills: ['AWS', 'Azure', 'CI/CD', 'Vercel', 'Netlify']
+  },
+  {
+    name: 'Soft Skills',
+    icon: `<svg class="w-10 h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg>`,
+    skills: ['Liderazgo', 'Trabajo en Equipo', 'Comunicación', 'Resolución de Problemas']
+  }
+];
+---
+
+<section id="skills" class="py-24 px-6 bg-spidey-darker">
+  <!-- Title -->
+  <div class="text-center mb-16">
+    <p class="text-spidey-light uppercase tracking-[0.3em] text-sm mb-4">// Mi arsenal tecnológico</p>
+    <h2 class="font-heading text-5xl md:text-6xl text-white">HABILIDADES</h2>
+    <div class="section-line"></div>
+  </div>
+
+  <!-- Skills Grid -->
+  <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    {categories.map((cat) => (
+      <div class="bg-spidey-dark/80 border border-spidey-web rounded-xl p-6 hover:border-spidey-red/50 transition-all duration-300 group hover:shadow-lg hover:shadow-spidey-red/10">
+        <div class="flex items-center gap-4 mb-5">
+          <div class="text-spidey-red group-hover:text-spidey-accent transition-colors duration-300" set:html={cat.icon} />
+          <h3 class="font-heading text-xl text-white">{cat.name}</h3>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          {cat.skills.map((skill) => (
+            <span class="inline-flex items-center px-3 py-1 rounded-full text-sm bg-spidey-web text-gray-300 hover:bg-spidey-red/20 hover:text-spidey-accent transition-colors duration-200">
+              {skill}
+            </span>
+          ))}
+        </div>
+      </div>
+    ))}
+  </div>
+</section>

@@ -1,0 +1,61 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --spidey-red: #e62429;
+  --spidey-blue: #1b3a7c;
+  --spidey-dark: #0a0e1a;
+  --spidey-darker: #060910;
+  --spidey-accent: #ff3d44;
+  --spidey-light: #4a9eff;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--spidey-darker);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--spidey-red);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--spidey-accent);
+}
+
+/* Text gradient utility */
+.text-gradient {
+  background: linear-gradient(135deg, var(--spidey-red) 0%, #ff6b6b 25%, #ffffff 50%, var(--spidey-light) 75%, var(--spidey-blue) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Glow effects */
+.glow-red {
+  box-shadow: 0 0 20px rgba(230, 36, 41, 0.3), 0 0 40px rgba(230, 36, 41, 0.1);
+}
+.glow-blue {
+  box-shadow: 0 0 20px rgba(74, 158, 255, 0.3), 0 0 40px rgba(74, 158, 255, 0.1);
+}
+
+/* Web pattern overlay */
+.web-pattern {
+  background-image:
+    repeating-linear-gradient(0deg, transparent, transparent 50px, rgba(255,255,255,0.01) 50px, rgba(255,255,255,0.01) 51px),
+    repeating-linear-gradient(90deg, transparent, transparent 50px, rgba(255,255,255,0.01) 50px, rgba(255,255,255,0.01) 51px);
+}
+
+/* Section title underline */
+.section-line {
+  @apply w-20 h-1 bg-spidey-red mx-auto mt-4;
+}
